@@ -464,7 +464,7 @@
           <p class="sub">Você não sabe fazer anúncio? Não sabe fazer vídeo? Não entende nada dessas coisas de internet? <strong>Então escuta bem: o Lobo Vendedor foi feito exatamente para você.</strong> Ele faz <strong>TUDO</strong> no seu lugar: faz o vídeo, faz as fotos, coloca o seu anúncio no ar, cuida dele todo dia e te conta o resultado <strong>com palavras simples, que qualquer pessoa entende</strong>. Você só fala o que você vende. <strong>Sem curso. Sem pagar caro para os outros fazerem. Sem você quebrar a cabeça com nada.</strong></p>
           <div class="hero-cta">
             <a class="btn" href="https://pay.kiwify.com.br/f7uVKpv" target="_blank" rel="noopener">Assinar o Lobo — R$ 197/mês</a>
-            <a class="btn ghost" href="#comecar">Ver a demonstração primeiro</a>
+            <a class="btn ghost" href="#como-funciona">Ver como funciona</a>
           </div>
           <p class="hero-note">Assinatura pela <strong>Kiwify</strong>: <strong>R$ 197 por mês</strong>, cobrados <strong>todo mês, automaticamente</strong>. <strong>Sem fidelidade</strong> — você cancela quando quiser.</p>
           <p class="hero-note"><strong>R$ 197 por mês — só o Lobo Vendedor.</strong> Você só responde <strong>7 perguntinhas simples</strong>. Não existe outra ferramenta que faça isso por você: <strong>ou o Lobo faz, ou você continua fazendo tudo sozinho — e perdendo venda.</strong></p>
@@ -721,7 +721,7 @@
             </div>
             <div class="price-actions">
               <a class="btn" href="https://pay.kiwify.com.br/f7uVKpv" target="_blank" rel="noopener">Assinar o Lobo — R$ 197/mês</a>
-              <a class="btn ghost" href="#comecar">Ver a demonstração — as 7 perguntinhas</a>
+              <a class="btn ghost" href="#como-funciona">Ver como funciona</a>
             </div>
             <p style="margin-top:16px; font-size:15.5px; color: var(--on-dark-soft)">Ao tocar em <strong style="color:#fffdf4">Assinar</strong>, você vai para a <strong style="color:#fffdf4">Kiwify</strong> e assina o plano <strong style="color:#fffdf4">Lobo Vendedor</strong>: <strong style="color:#fffdf4">R$ 197 por mês</strong>, cobrados <strong style="color:#fffdf4">todo mês, automaticamente</strong>. É mês a mês, <strong style="color:#fffdf4">sem fidelidade</strong> — você cancela quando quiser, direto na Kiwify.</p>
           </div>
@@ -757,22 +757,9 @@
           <p><strong style="color:#fffdf4">Por R$ 197 por mês — só o Lobo Vendedor.</strong> Não tem meio-termo. Não tem outra ferramenta igual. As outras te abandonam no meio do caminho, curso te cansa, quem cobra para fazer cobra caro. O Lobo é a única saída para quem tem 35+, quer vender e se recusa a perder tempo aprendendo coisa difícil. Você só precisa de duas coisas: saber o que quer vender e quanto pode investir. O resto — <strong style="color:#fffdf4">absolutamente todo o resto</strong> — é com o Lobo.</p>
           <div style="display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin-top:30px; position:relative; z-index:1">
             <a class="btn" href="https://pay.kiwify.com.br/f7uVKpv" target="_blank" rel="noopener" style="margin-top:0">Assinar o Lobo — R$ 197/mês</a>
-            <button class="btn ghost" id="showQuestions" type="button" aria-expanded="false" aria-controls="questions" style="margin-top:0">Ver a demonstração — as 7 perguntinhas</button>
+            <a class="btn ghost" href="#como-funciona" style="margin-top:0">Ver como funciona</a>
           </div>
           <p style="margin-top:14px; font-size:16px">R$ 197/mês · Só o Lobo Vendedor · Assinatura pela Kiwify, cobrada <strong style="color:#fffdf4">todo mês, automaticamente</strong>. <strong style="color:#fffdf4">Sem fidelidade</strong> — cancele quando quiser.</p>
-          <div class="questions" id="questions">
-            <h3>É só isso. Uma de cada vez, sem pressa:</h3>
-            <ol>
-              <li>O que você vende ou pretende vender?</li>
-              <li>Para quem é? (tem botão “decide por mim”)</li>
-              <li>Quanto você tem para gastar com anúncio?</li>
-              <li>Qual é o seu WhatsApp para receber os clientes?</li>
-              <li>Você já tem Facebook ou Instagram?</li>
-              <li>Quanto custa o que você vende?</li>
-              <li>Tem até 3 fotos do que você vende? (se não tiver, o Lobo cria as imagens)</li>
-            </ol>
-            <p class="done">Respondeu? <strong>O Lobo faz o anúncio, você aprova, e só então ele entra no ar.</strong></p>
-          </div>
         </div>
       </div>
     </section>
@@ -841,14 +828,6 @@
           }
         })();
 
-        var btn = document.getElementById('showQuestions');
-        var box = document.getElementById('questions');
-        btn.addEventListener('click', function () {
-          var open = box.classList.toggle('open');
-          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-          btn.textContent = open ? 'Esconder as perguntinhas' : 'Ver as 7 perguntinhas que eu vou responder';
-          if (open) { box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-        });
       })();
     </script>
   </body>
